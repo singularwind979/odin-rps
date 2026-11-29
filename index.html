@@ -28,7 +28,7 @@
   <script type="module" src="dist/index.js"></script>
 </head>
 
-<body class="flex flex-col items-cross-center g-5">
+<body class="flex flex-col items-cross-center g-5 p-4">
   <header>
     <h1 class="title">Rock, Paper, Scissors</h1>
   </header>
@@ -36,61 +36,61 @@
   <main class="flex flex-col g-6 flexweight-1">
     <section id="rules" class="flex flex-col items-cross-center g-4">
       <h2 class="title">Rules</h2>
-      <div class="grid grid-cols-3 g-4">
-        <span class="icon-rock">Rock</span>
-        <span class="icon-greater-than">beats</span>
-        <span class="icon-scissors">Scissors</span>
-        <span class="icon-scissors">Scissors</span>
-        <span class="icon-greater-than">beats</span>
-        <span class="icon-paper">Papper</span>
-        <span class="icon-paper">Papper</span>
-        <span class="icon-greater-than">beats</span>
-        <span class="icon-rock">Rock</span>
+      <div class="grid grid-cols-3 g-4 p-4 b-3 b-double r-4 sh-2">
+        <span class="icon-rock p-2">Rock</span>
+        <span class="icon-greater-than p-2">beats</span>
+        <span class="icon-scissors p-2">Scissors</span>
+        <span class="icon-scissors p-2">Scissors</span>
+        <span class="icon-greater-than p-2">beats</span>
+        <span class="icon-paper p-2">Papper</span>
+        <span class="icon-paper p-2">Papper</span>
+        <span class="icon-greater-than p-2">beats</span>
+        <span class="icon-rock p-2">Rock</span>
       </div>
     </section>
 
     <section id="playground" class="flex flex-col items-cross-center g-4">
       <h2 class="title">Playground</h2>
       <div class="grid grid-cols-3 g-4">
-        <div id="human" class="flex flex-col g-3">
-          <div class="profile flex items-cross-center cells-main-spaced g-2">
-            <span class="icon-user">Human</span>
+        <div id="human" class="flex flex-col g-3 p-4 b-1 r-4 sh-2">
+          <div class="profile flex flex-multi-line items-cross-center cells-main-spaced g-2 p-y-1">
+            <span class="icon-user fixed-size-x-5">Human</span>
             <div class="flex items-cross-center g-2">
               <label for="human-score">Score:</label>
               <output id="human-score">0</output>
             </div>
           </div>
-          <div class="moves flex items-cross-center cells-main-center g-2">
-            <button class="icon-rock" type="button" data-move="rock">Rock</button>
-            <button class="icon-paper" type="button" data-move="paper">Paper</button>
-            <button class="icon-scissors" type="button" data-move="scissors">Scissors</button>
+          <div class="moves flex flex-multi-line items-cross-center cells-main-center g-2">
+            <button class="icon-rock flex items-cross-center cells-main-center fixed-size-5 p-2 r-circle b-2 sh-3" type="button" data-move="rock">Rock</button>
+            <button class="icon-paper flex items-cross-center cells-main-center fixed-size-5 p-2 r-circle b-2 sh-3" type="button" data-move="paper">Paper</button>
+            <button class="icon-scissors flex items-cross-center cells-main-center fixed-size-5 p-2 r-circle b-2 sh-3" type="button" data-move="scissors">Scissors</button>
           </div>
         </div>
 
-        <div id="control" class="flex flex-col items-cross-center cells-main-center g-3">
+        <div id="control" class="flex flex-col items-cross-center cells-main-center g-3 p-4">
           <div>VS</div>
           <div class="flex items-cross-center g-2">
             <label for="round">Round:</label>
             <output id="round">0</output>
           </div>
           <div class="actions flex flex-multi-line cells-main-center g-2">
-            <button id="start-btn" class="icon-start" type="button">Start Game</button>
-            <button id="reset-btn" class="icon-reset" type="button">New Game</button>
+            <button id="start-btn" class="icon-start p-x-4 p-y-2 b-2 r-pill sh-3" type="button">Start Game</button>
+            <button id="reset-btn" class="icon-reset p-x-4 p-y-2 b-2 r-pill sh-3" type="button">New Game</button>
           </div>
         </div>
 
-        <div id="computer" class="flex flex-col g-3">
-          <div class="profile flex items-cross-center cells-main-spaced g-2">
-            <span class="icon-pc">Computer</span>
+        <div id="computer" class="flex flex-col g-3 p-4 b-1 r-4 sh-2">
+          <div class="profile flex flex-multi-line items-cross-center cells-main-spaced g-2 p-y-1">
+            <span class="icon-pc fixed-size-x-5">Computer</span>
             <div class="flex items-cross-center g-2">
               <label for="computer-score">Score:</label>
               <output id="computer-score">0</output>
             </div>
           </div>
-          <div class="moves flex items-cross-center cells-main-center g-2">
-            <span class="icon-rock" data-move="rock">Rock</span>
-            <span class="icon-paper" data-move="paper">Paper</span>
-            <span class="icon-scissors" data-move="scissors">Scissors</span>
+          <div class="moves flex flex-multi-line items-cross-center cells-main-center g-2">
+            <span class="icon-rock flex items-cross-center cells-main-center fixed-size-5 p-2 r-circle b-2 b-dotted sh-3" data-move="rock">Rock</span>
+            <span class="icon-paper flex items-cross-center cells-main-center fixed-size-5 p-2 r-circle b-2 b-dotted sh-3" data-move="paper">Paper</span>
+            <span class="icon-scissors flex items-cross-center cells-main-center fixed-size-5 p-2 r-circle b-2 b-dotted sh-3" data-move="scissors">Scissors</span>
           </div>
         </div>
       </div>
