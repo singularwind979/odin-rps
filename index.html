@@ -23,6 +23,11 @@
   <meta property="og:title"       content="Rock Scissors Paper">
   <meta property="og:description" content="Rock Scissors Paper game built for The Odin Project Foundations curriculum.">
 
+  <!-- Google Fonts: pixel type and Material Symbols -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=VT323&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
+
   <!-- CSS and JS entry points -->
   <link rel="stylesheet" href="styles/entry.css">
   <script type="module" src="dist/index.js"></script>
@@ -30,66 +35,66 @@
 
 <body class="flex flex-col items-cross-center g-5 p-4">
   <header>
-    <h1 class="title font-5 font-bold text-center font-neutral-7"><sup>Rock</sup> <sub>Scissors</sub> <sup>Paper</sup></h1>
+    <h1 class="title font-pixel font-5 font-bold text-center font-neutral-7"><sup>Rock</sup> <sub>Scissors</sub> <sup>Paper</sup></h1>
   </header>
 
   <main class="flex flex-col g-6 flexweight-1">
     <section id="rules" class="flex flex-col items-cross-center g-4">
-      <h2 class="title font-3 font-bold text-center font-neutral-9">Rules</h2>
-      <div class="grid grid-cols-3 g-4 p-4 b-3 b-double r-4 sh-3 font-2 text-center bg-white b-neutral-2 font-neutral-9">
-        <span class="icon-rock p-2">Rock</span>
-        <span class="icon-greater-than p-2 font-1 font-light font-italic font-neutral-5">beats</span>
-        <span class="icon-scissors p-2">Scissors</span>
-        <span class="icon-scissors p-2">Scissors</span>
-        <span class="icon-greater-than p-2 font-1 font-light font-italic font-neutral-5">beats</span>
-        <span class="icon-paper p-2">Papper</span>
-        <span class="icon-paper p-2">Papper</span>
-        <span class="icon-greater-than p-2 font-1 font-light font-italic font-neutral-5">beats</span>
-        <span class="icon-rock p-2">Rock</span>
+      <h2 class="title font-pixel font-3 font-bold text-center font-neutral-9">Rules</h2>
+      <div class="grid grid-cols-3 g-4 p-4 b-3 b-double r-4 sh-3 font-terminal font-2 text-center bg-white b-neutral-2 font-neutral-9">
+        <span class="icon-landscape p-2">Rock</span>
+        <span class="icon-chevron_right p-2 font-1 font-light font-italic font-neutral-5">beats</span>
+        <span class="icon-content_cut p-2">Scissors</span>
+        <span class="icon-content_cut p-2">Scissors</span>
+        <span class="icon-chevron_right p-2 font-1 font-light font-italic font-neutral-5">beats</span>
+        <span class="icon-description p-2">Papper</span>
+        <span class="icon-description p-2">Papper</span>
+        <span class="icon-chevron_right p-2 font-1 font-light font-italic font-neutral-5">beats</span>
+        <span class="icon-landscape p-2">Rock</span>
       </div>
     </section>
 
     <section id="playground" class="flex flex-col items-cross-center g-4">
-      <h2 class="title font-3 font-bold text-center font-neutral-9">Playground</h2>
+      <h2 class="title font-pixel font-3 font-bold text-center font-neutral-9">Playground</h2>
       <div class="grid grid-cols-3 g-4">
         <div id="human" class="flex flex-col g-3 p-4 b-1 r-4 sh-3 bg-white b-sky-4">
           <div class="profile flex flex-multi-line items-cross-center cells-main-spaced g-2 p-y-1">
-            <span class="icon-user fixed-size-x-5 font-2 font-bold font-sky-8">Human</span>
+            <span class="icon-person fixed-size-x-5 font-terminal font-2 font-bold font-sky-8">Human</span>
             <div class="flex items-cross-center g-2">
-              <label class="font-1 font-neutral-6" for="human-score">Score:</label>
-              <output class="font-3 font-bold font-sky-9" id="human-score">0</output>
+              <label class="font-terminal font-1 font-neutral-6" for="human-score">Score:</label>
+              <output class="font-terminal font-3 font-bold font-sky-9" id="human-score">0</output>
             </div>
           </div>
           <div class="moves flex flex-multi-line items-cross-center cells-main-center g-2">
-            <button class="icon-rock flex items-cross-center cells-main-center fixed-size-5 p-2 r-circle b-2 sh-3 font-2 font-sky-8 b-sky-4" type="button" data-move="rock">Rock</button>
-            <button class="icon-paper flex items-cross-center cells-main-center fixed-size-5 p-2 r-circle b-2 sh-3 font-2 font-sky-8 b-sky-4" type="button" data-move="paper">Paper</button>
-            <button class="icon-scissors flex items-cross-center cells-main-center fixed-size-5 p-2 r-circle b-2 sh-3 font-2 font-sky-8 b-sky-4" type="button" data-move="scissors">Scissors</button>
+            <button class="icon-landscape flex items-cross-center cells-main-center fixed-size-5 p-2 r-circle b-2 sh-3 font-terminal font-2 font-sky-8 b-sky-4" type="button" data-move="rock">Rock</button>
+            <button class="icon-description flex items-cross-center cells-main-center fixed-size-5 p-2 r-circle b-2 sh-3 font-terminal font-2 font-sky-8 b-sky-4" type="button" data-move="paper">Paper</button>
+            <button class="icon-content_cut flex items-cross-center cells-main-center fixed-size-5 p-2 r-circle b-2 sh-3 font-terminal font-2 font-sky-8 b-sky-4" type="button" data-move="scissors">Scissors</button>
           </div>
         </div>
 
         <div id="control" class="flex flex-col items-cross-center cells-main-center g-3 p-4">
-          <div class="font-8 font-bold font-italic text-center font-neutral-5"><sup class="font-8 font-sky-8">V</sup><sub class="font-8 font-rose-8">S</sub></div>
+          <div class="font-pixel font-8 font-bold font-italic text-center font-neutral-5"><sup class="font-8 font-sky-8">V</sup><sub class="font-8 font-rose-8">S</sub></div>
           <div class="flex items-cross-center g-2">
-            <label class="font-1 font-neutral-6" for="round">Round:</label>
-            <output class="font-3 font-bold font-neutral-8" id="round">0</output>
+            <label class="font-terminal font-1 font-neutral-6" for="round">Round:</label>
+            <output class="font-terminal font-3 font-bold font-neutral-8" id="round">0</output>
           </div>
           <div class="actions flex flex-multi-line cells-main-center g-2">
-            <button id="game-btn" class="icon-game p-x-4 p-y-2 b-2 r-pill sh-3 font-2 font-bold font-emerald-8 b-emerald-4" type="button">G A M E ! ! !</button>
+            <button id="game-btn" class="icon-sports_esports font-pixel p-x-4 p-y-2 b-2 r-pill sh-3 font-2 font-bold font-emerald-8 b-emerald-4" type="button">G A M E ! ! !</button>
           </div>
         </div>
 
         <div id="computer" class="flex flex-col g-3 p-4 b-1 r-4 sh-3 bg-white b-rose-4">
           <div class="profile flex flex-multi-line items-cross-center cells-main-spaced g-2 p-y-1">
-            <span class="icon-pc fixed-size-x-5 font-2 font-bold font-rose-8">Computer</span>
+            <span class="icon-computer fixed-size-x-5 font-terminal font-2 font-bold font-rose-8">Computer</span>
             <div class="flex items-cross-center g-2">
-              <label class="font-1 font-neutral-6" for="computer-score">Score:</label>
-              <output class="font-3 font-bold font-rose-9" id="computer-score">0</output>
+              <label class="font-terminal font-1 font-neutral-6" for="computer-score">Score:</label>
+              <output class="font-terminal font-3 font-bold font-rose-9" id="computer-score">0</output>
             </div>
           </div>
           <div class="moves flex flex-multi-line items-cross-center cells-main-center g-2">
-            <span class="icon-rock flex items-cross-center cells-main-center fixed-size-5 p-2 r-circle b-2 b-dotted sh-3 font-2 bg-neutral-2 font-rose-8 b-rose-4" data-move="rock">Rock</span>
-            <span class="icon-paper flex items-cross-center cells-main-center fixed-size-5 p-2 r-circle b-2 b-dotted sh-3 font-2 bg-neutral-2 font-rose-8 b-rose-4" data-move="paper">Paper</span>
-            <span class="icon-scissors flex items-cross-center cells-main-center fixed-size-5 p-2 r-circle b-2 b-dotted sh-3 font-2 bg-neutral-2 font-rose-8 b-rose-4" data-move="scissors">Scissors</span>
+            <span class="icon-landscape flex items-cross-center cells-main-center fixed-size-5 p-2 r-circle b-2 b-dotted sh-3 font-terminal font-2 bg-neutral-2 font-rose-8 b-rose-4" data-move="rock">Rock</span>
+            <span class="icon-description flex items-cross-center cells-main-center fixed-size-5 p-2 r-circle b-2 b-dotted sh-3 font-terminal font-2 bg-neutral-2 font-rose-8 b-rose-4" data-move="paper">Paper</span>
+            <span class="icon-content_cut flex items-cross-center cells-main-center fixed-size-5 p-2 r-circle b-2 b-dotted sh-3 font-terminal font-2 bg-neutral-2 font-rose-8 b-rose-4" data-move="scissors">Scissors</span>
           </div>
         </div>
       </div>
