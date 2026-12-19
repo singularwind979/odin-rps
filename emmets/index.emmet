@@ -1,0 +1,81 @@
+body > (
+  header > (
+    h1 > (
+      sup{Rock} +
+      { } +
+      sub{Paper} +
+      { } +
+      sup{Scissors}
+    )
+  ) +
+  main > (
+    section#rules > (
+      h2{Rules} +
+      div > (
+        span{Rock} +
+        span{beats} +
+        span{Scissors} +
+        span{Scissors} +
+        span{beats} +
+        span{Paper} +
+        span{Paper} +
+        span{beats} +
+        span{Rock}
+      )
+    ) +
+    section#playground > (
+      h2{Playground} +
+      div > (
+        div#user > (
+          div > (
+            output#user-role-output{User} +
+            div > (
+              label[for=user-score]{Score:} +
+              output#user-score{0}
+            )
+          ) +
+          div#user-moves > (
+            button:button[data-move=rock]{Rock} +
+            button:button[data-move=paper]{Paper} +
+            button:button[data-move=scissors]{Scissors}
+          )
+        ) +
+        div#panel > (
+          p > (
+            sup{V} +
+            sub{S}
+          ) +
+          div > (
+            label[for=round-number]{Round:} +
+            output#round-number{0}
+          ) +
+          div > (
+            label[for=round-winner]{Winner:} +
+            output#round-winner
+          )
+        ) +
+        div#bot > (
+          div > (
+            output#bot-role-output{Bot} +
+            div > (
+              label[for=bot-score]{Score:} +
+              output#bot-score{0}
+            )
+          ) +
+          div#bot-moves > (
+            span[data-move=rock]{Rock} +
+            span[data-move=paper]{Paper} +
+            span[data-move=scissors]{Scissors}
+          )
+        )
+      )
+    )
+  ) +
+  footer > (
+    p > (
+      {&copy; } +
+      time[datetime=2026]{2026} +
+      { Singularwind}
+    )
+  )
+)
