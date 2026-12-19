@@ -1,6 +1,6 @@
 # Rock Paper Scissors
 
-A browser-based Rock Paper Scissors game, built as my solution to [The Odin Project's Rock Paper Scissors project](https://www.theodinproject.com/lessons/foundations-rock-paper-scissors).
+A Rock Paper Scissors game built as my solution to [The Odin Project's Rock Paper Scissors project](https://www.theodinproject.com/lessons/foundations-rock-paper-scissors).
 
 ## Tech stack
 

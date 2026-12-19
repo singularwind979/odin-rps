@@ -2,7 +2,7 @@
   "name": "odin-rps",
   "version": "1.0.0",
   "private": true,
-  "description": "Rock Paper Scissors game built for The Odin Project Foundations curriculum.",
+  "description": "A Rock Paper Scissors game built as my solution to The Odin Project's Rock Paper Scissors project.",
   "homepage": "https://github.com/singularwind979/odin-rps#readme",
   "bugs": {
     "url": "https://github.com/singularwind979/odin-rps/issues"
